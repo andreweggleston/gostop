@@ -283,7 +283,7 @@ class GostopFlask():
             plt.figure(figsize=(15, 10))
             gameid_axis = plt.gca()
 
-            for player, group in df.groupby("player_name"):
+            for player, group in df.groupby("player_username"):
                 group = group.sort_values("normalized_game_id")
 
                 # Cumulative sum of points
